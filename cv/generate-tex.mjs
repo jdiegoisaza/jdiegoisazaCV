@@ -42,7 +42,8 @@ function buildHeader({ perfil }) {
     `\\email{${escapeLatex(perfil.email)}}`,
     `\\github{${escapeLatex(handleFromUrl(perfil.github, "github.com"))}}`,
     `\\linkedin{${escapeLatex(handleFromUrl(perfil.linkedin, "linkedin.com"))}}`,
-    `\\extrainfo{\\faGlobe\\ \\href{${perfil.sitioWeb}}{jdiegoisaza}}`,
+    // El texto visible es la URL completa: impreso o parseado por un ATS, "jdiegoisaza" solo no dice a dónde apunta.
+    `\\extrainfo{\\faGlobe\\ \\href{${perfil.sitioWeb}}{${escapeLatex(perfil.sitioWeb)}}}`,
   ].join("\n");
 }
 
@@ -154,6 +155,8 @@ function buildBody(cv) {
   return [
     "%----------- PERFIL -----------",
     `\\cvsection{${escapeLatex(ui.pdf.perfil)}}`,
+    // \cvsection termina en modo horizontal: sin \par, la 1.ª palabra del perfil queda en la línea del título.
+    "\\par",
     "\\begin{cvparagraph}",
     escapeLatex(cv.perfil.perfilCV),
     "\\end{cvparagraph}",

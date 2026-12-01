@@ -7,7 +7,7 @@
 \documentclass[11pt, a4paper]{awesome-cv}
 
 % Configuración de márgenes
-\geometry{left=1.5cm, top=1.5cm, right=1.5cm, bottom=1.5cm, footskip=.5cm}
+\geometry{left=1.5cm, top=1.2cm, right=1.5cm, bottom=1.2cm, footskip=.5cm}
 
 % Colores y fuente
 \definecolor{awesome-blue}{RGB}{0,102,204}
@@ -34,6 +34,11 @@
   \end{itemize}
   \vspace{1.0mm}
 }
+
+% Evita títulos de sección huérfanos al pie de página: si no caben ~9 líneas, la sección pasa a la página siguiente.
+\usepackage{needspace}
+\let\acvCvsectionOrig\cvsection
+\renewcommand{\cvsection}[1]{\par\Needspace{9\baselineskip}\acvCvsectionOrig{#1}}
 
 % Como cvskills, pero con la columna de texto más angosta: las etiquetas de emisor
 % ("The Linux Foundation") son más largas que las de Habilidades y desbordaban el margen.
