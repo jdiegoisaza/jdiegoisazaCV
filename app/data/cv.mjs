@@ -62,12 +62,12 @@ export const perfil = {
   github: "https://github.com/jdiegoisaza",
   linkedin: "https://linkedin.com/in/jdiegoisaza",
   // Solo para el PDF (\extrainfo en el header, después de LinkedIn).
-  sitioWeb: "https://salmon-bush-02614530f.7.azurestaticapps.net/",
+  sitioWeb: "https://jdiegoisaza.github.io/jdiegoisazaCV/",
   resumen:
     "Especialista DevSecOps con foco en Azure DevOps, automatización de pipelines CI/CD y estandarización de controles de seguridad a escala organizacional. Diseñé un sistema propio de extensiones y pipeline decorators que inyecta automáticamente controles DevSecOps en cientos de pipelines y decenas de repositorios, y estuve encargado de la homologación de las herramientas DevSecOps de Bancolombia hacia Banco Agrícola (Grupo Cibest, El Salvador), incluyendo contribución directa al proyecto open source Engine Tools.",
   // Versión más completa usada en el PDF (el hero del sitio usa la versión corta de arriba).
   perfilCV:
-    "Especialista DevSecOps con foco en Azure DevOps, automatización de pipelines CI/CD y estandarización de controles de seguridad a escala organizacional. Diseñé un sistema propio de extensiones y pipeline decorators que inyecta automáticamente controles DevSecOps en cientos de pipelines y decenas de repositorios, y estuve encargado de la homologación de las herramientas DevSecOps de Bancolombia hacia Banco Agrícola (Grupo Cibest, El Salvador), incluyendo contribución directa al proyecto open source Engine Tools. Ingeniero de Sistemas (Universidad de Antioquia), con bases en desarrollo web (Java, Angular). Experiencia integrando controles SAST, SCA, detección de secretos y escaneo de IaC (SonarQube, JFrog Xray, Trivy, Gitleaks, TruffleHog, Checkov). Credenciales de Google Cloud Skills Boost (incluye laboratorios de Kubernetes Engine), AWS Skill Builder y The Linux Foundation (GitOps). Orientado a seguridad desde el diseño (shift-left), automatización con Python, PowerShell y Bash, y colaboración ágil (Scrum).",
+    "Especialista DevSecOps con foco en Azure DevOps, automatización de pipelines CI/CD y estandarización de controles de seguridad a escala organizacional. Diseñé un sistema propio de extensiones y pipeline decorators que inyecta automáticamente controles DevSecOps en cientos de pipelines y decenas de repositorios, y estuve encargado de la homologación de las herramientas DevSecOps de Bancolombia hacia Banco Agrícola (Grupo Cibest, El Salvador), incluyendo contribución directa al proyecto open source Engine Tools. Ingeniero de Sistemas (Universidad de Antioquia), con bases en desarrollo web (Java, Angular). Experiencia integrando controles SAST, SCA, detección de secretos y escaneo de IaC (SonarQube, JFrog Xray, Trivy, Gitleaks, TruffleHog, Checkov). Stack complementario: AWS (EKS, Lambda, EC2, SQS, EventBridge, RDS, DynamoDB, S3), IaC con CloudFormation, pruebas de performance con JMeter y observabilidad con Grafana y Dynatrace. Credenciales de Google Cloud Skills Boost (incluye laboratorios de Kubernetes Engine), AWS Skill Builder y The Linux Foundation (GitOps). Orientado a seguridad desde el diseño (shift-left), automatización con Python, PowerShell y Bash, y colaboración ágil (Scrum).",
 };
 
 export const experiencia = [
@@ -97,7 +97,7 @@ export const experiencia = [
       "Integré y operé controles de seguridad en el pipeline: SonarQube (SAST), JFrog Xray y Trivy (SCA / escaneo de contenedores), Gitleaks y TruffleHog (detección de secretos) y Checkov (escaneo de IaC), gestionando artefactos en JFrog Artifactory.",
       "Administré Azure Repos, Azure Boards, Azure Artifacts y Environments, definiendo estrategias de branching y control de aprobaciones por ambiente.",
       "Automaticé procesos de integración y despliegue con Python, PowerShell, Bash y YAML, consumiendo la API REST de Azure DevOps y Azure CLI.",
-      "Soporte en contenedores con Docker y despliegues sobre Azure Kubernetes Service (AKS); colaboración en observabilidad básica con Prometheus y Grafana, dentro de un marco ágil (Scrum).",
+      "Soporte en contenedores con Docker y despliegues sobre Azure Kubernetes Service (AKS); colaboración en observabilidad con Prometheus y Grafana, dentro de un marco ágil (Scrum).",
     ],
   },
   {
@@ -158,19 +158,21 @@ export const habilidades = [
       "Git",
     ],
   },
-  { categoria: "Cloud", items: ["Azure (avanzado)", "AKS (soporte)", "GCP (básico)", "AWS (básico)"] },
+  { categoria: "Cloud", items: ["Azure (avanzado)", "AKS (soporte)", "GCP (básico)"] },
+  { categoria: "AWS", items: ["EKS", "Lambda", "EC2", "SQS", "EventBridge", "RDS", "DynamoDB", "S3"] },
   { categoria: "Contenedores", items: ["Docker (intermedio)", "Kubernetes (intermedio)"] },
-  { categoria: "IaC", items: ["Terraform", "YAML Pipelines"] },
+  { categoria: "IaC", items: ["Terraform", "AWS CloudFormation", "YAML Pipelines"] },
   {
     categoria: "DevSecOps (SAST/SCA)",
     items: ["SonarQube", "JFrog Xray", "Trivy", "Checkov (IaC Scanning)", "OWASP Top 10"],
   },
   {
     categoria: "Secretos & Artefactos",
-    items: ["Gitleaks", "TruffleHog (Secrets Detection)", "Artifactory", "SBOM"],
+    items: ["Gitleaks", "TruffleHog (Secrets Detection)", "Criptografía en pipelines", "Artifactory", "SBOM"],
   },
   { categoria: "Scripting", items: ["Python", "PowerShell", "Bash"] },
-  { categoria: "Observabilidad", items: ["Prometheus", "Grafana"] },
+  { categoria: "Observabilidad", items: ["Grafana (2 años)", "Prometheus", "Dynatrace (conocimientos)"] },
+  { categoria: "Pruebas de Performance", items: ["JMeter"] },
   { categoria: "Desarrollo", items: ["Java", "Spring Boot", "Python", "TypeScript", "Angular", "React"] },
   { categoria: "Bases de Datos", items: ["SQL (PostgreSQL, MySQL)", "NoSQL (MongoDB)"] },
   { categoria: "Agile", items: ["Scrum", "Kanban"] },
